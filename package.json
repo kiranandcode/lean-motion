@@ -1,0 +1,11 @@
+{
+  "name": "lean-motion",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "start": "node player/serve.ts",
+    "render": "node player/render-video.ts"
+  }
+}

@@ -1,0 +1,13 @@
+name = "motion"
+defaultTargets = ["Motion", "Proofs"]
+
+[[lean_lib]]
+name = "Motion"
+
+[[lean_lib]]
+name = "Scenes"
+
+# Proofs that scenes import and explain with `proof_steps%`.
+[[lean_lib]]
+name = "Proofs"
+globs = ["Proofs.+"]

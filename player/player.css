@@ -1,0 +1,26 @@
+@font-face { font-family: 'Libre Baskerville'; font-weight: 400; src: url(fonts/LibreBaskerville-Regular.woff2) }
+@font-face { font-family: 'Libre Baskerville'; font-weight: 700; src: url(fonts/LibreBaskerville-Bold.woff2) }
+@font-face { font-family: 'Inter'; font-weight: 400; src: url(fonts/Inter-Regular.woff2) }
+@font-face { font-family: 'Inter'; font-weight: 600; src: url(fonts/Inter-SemiBold.woff2) }
+@font-face { font-family: 'Roboto Mono'; font-weight: 400; src: url(fonts/RobotoMono-Regular.woff2) }
+@font-face { font-family: 'Roboto Mono'; font-weight: 700; src: url(fonts/RobotoMono-Bold.woff2) }
+
+* { box-sizing: border-box }
+body { margin: 0; height: 100vh; display: flex; flex-direction: column; gap: 12px; padding: 16px; background: #f3f3f3; color: #222; font: 14px Inter, system-ui, sans-serif }
+main { flex: 1; min-height: 0; display: flex; gap: 16px }
+#stage { flex: 1; min-width: 0; height: 100% }
+#proof { flex: 0 0 38%; margin: 0; padding: 16px 0; overflow: auto; background: #fff; font: 13px/1.6 'Roboto Mono', monospace }
+#proof div { padding: 0 16px; white-space: pre-wrap; opacity: .45 }
+#proof div.lit { opacity: 1; background: #e6f4f6 }
+#caption { margin: 0; min-height: 1.4em; text-align: center; font-size: 16px }
+footer { display: flex; gap: 12px; align-items: center }
+#track { flex: 1 }
+#beats { position: relative; height: 16px; font-size: 11px; color: #666 }
+#beats button { position: absolute; padding: 0 3px; border: 0; border-left: 1px solid #999; background: none; font: inherit; color: inherit; text-align: left; overflow: hidden; white-space: nowrap; cursor: pointer }
+#seek { display: block; width: 100%; margin: 0 }
+#clock { font-variant-numeric: tabular-nums }
+#status { margin: 0; max-height: 30vh; overflow: auto; padding: 8px 12px; background: #fbe9e7; white-space: pre-wrap }
+
+/* ?bare=1, for rendering: the picture alone */
+body.bare { padding: 0; background: #fff }
+body.bare > :not(main) { display: none }
